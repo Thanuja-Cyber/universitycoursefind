@@ -1,0 +1,20 @@
+body{font-family:Inter,"Segoe UI",Arial,sans-serif}
+#results .empty{padding:10px 0 0}
+.campuses{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,38px);margin:28px auto 4px}
+.campuses img{height:clamp(30px,4.1vw,51px);width:clamp(30px,4.1vw,51px);object-fit:contain;transition:transform .2s}
+.campuses img:hover{transform:translateY(-4px)}
+#results .grid{gap:18px}
+#results article{padding:22px 23px 18px;display:flex;flex-direction:column;gap:14px;box-shadow:0 4px 16px #312d6508;transition:box-shadow .2s,border-color .2s}
+#results article:hover{border-color:#c3b4f4;box-shadow:0 8px 28px #3729750f}
+.university{display:flex;align-items:center;gap:14px;font-size:15px;font-weight:600;line-height:1.35;color:#514c6f}
+.badge{display:grid;place-items:center;width:56px;height:56px;flex:none;border-radius:13px;background:#fff;border:1px solid #eceaf6;padding:5px}
+.badge img{object-fit:contain;width:44px;height:44px}
+.badge.wide{width:117px}.wide img{width:105px}.badge.navy{background:#192449}
+#results article h3{line-height:1.28;font-size:20px;letter-spacing:-.4px}
+#results article small{margin:0;font-weight:500}
+.metrics{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;border-top:1px solid #efedf8;padding-top:14px;margin-top:auto;font-size:14px;color:#615c78}
+.metrics strong{color:#5431bf;font-size:18px;margin-left:5px;font-variant-numeric:tabular-nums}
+.metrics span:last-child{font-size:13px;color:#186553;background:#e5f7f0;padding:5px 9px;border-radius:7px;font-weight:600}
+#results h3.group{margin-top:30px}
+@media(max-width:680px){#results article{padding:18px}.campuses{gap:10px}.campuses img{width:9vw;height:9vw}.campuses img:nth-child(n+8){display:none}.metrics{font-size:13px}.metrics strong{font-size:16px}}
+.badge img[src$="ruh.ico"]{width:25px;height:25px}.university span:last-child{overflow-wrap:anywhere}

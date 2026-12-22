@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "functions": {"api/updates.py":{"maxDuration":60,"includeFiles":"lib/**"}},
+  "crons": [{"path":"/api/updates","schedule":"30 0 * * *"}]
+}
